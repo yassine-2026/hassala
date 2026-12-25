@@ -1,5 +1,11 @@
 plugins { id 'com.android.application' }
 
+def envOr(String key, String fallback) {
+    def v = System.getenv(key)
+    return (v == null || v.trim().isEmpty()) ? fallback : v
+}
+
+
 android {
     namespace 'com.hassala.app'
     compileSdk 34
@@ -15,9 +21,10 @@ android {
     signingConfigs {
         release {
             storeFile file("keystore/hassala-release.jks")
-            storePassword System.getenv("KS_PASS") ?: "hassala2026"
-            keyAlias System.getenv("KS_ALIAS") ?: "hassala"
-            keyPassword System.getenv("KS_PASS") ?: "hassala2026"
+            // env overrides (used by CI); falls back to the bundled demo keystore
+            storePassword envOr("KS_PASS", "hassala2026")
+            keyAlias envOr("KS_ALIAS", "hassala")
+            keyPassword envOr("KS_PASS", "hassala2026")
         }
     }
 
