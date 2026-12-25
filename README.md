@@ -44,7 +44,7 @@
 3. من الهاتف: **الإعدادات → الأمان → تثبيت من مصادر غير معروفة** (مرة واحدة فقط).
 4. ثبّت وافتح — التطبيق جاهز فورًا بدون أي إعداد.
 
-> الحزمة: `com.hassala.app` · الحجم ≈ 2.5 MB · يعمل من Android 6.0 (API 23) حتى Android 15.
+> الحزمة: `com.hassala.app` · الحجم ≈ 447 KB · يعمل من Android 6.0 (API 23) حتى Android 15.
 
 ---
 
@@ -85,7 +85,7 @@ app/src/main/
 └── res/                # أيقونات مُولّدة، السبلاش، المظهر
 ```
 
-**لماذا WebView؟** حجم صغير (~2.5MB بدل 15-25MB مع Flutter)، سرعة تطوير، نفس الكود يعمل كموقع ويب، وتوافق كامل مع كل أجهزة أندرويد — مع وصول أصلي للاهتزاز والمشاركة.
+**لماذا WebView؟** حجم صغير (~450KB بدل 15-25MB مع Flutter)، سرعة تطوير، نفس الكود يعمل كموقع ويب، وتوافق كامل مع كل أجهزة أندرويد — مع وصول أصلي للاهتزاز والمشاركة.
 
 **الأداء:** لا مكتبات خارجية (0 dependency في الواجهة)، تحريك بـ CSS transforms + requestAnimationFrame، و`backdrop-filter` مع بدائل.
 
@@ -116,5 +116,5 @@ MIT © 2026 — راجع [LICENSE](LICENSE).
 <details>
 <summary><b>English summary</b></summary>
 
-**Hassala** is an offline-first savings-challenge app built with a native Android shell + a zero-dependency web UI: animated jar, goal tracking with daily-target math, 52-week / 30-day / 100-day challenges, streaks, stats, shareable achievement cards, PIN lock, JSON backup, 3 languages and 12 currencies. ~2.5 MB APK, minSdk 23, no INTERNET permission at all.
+**Hassala** is an offline-first savings-challenge app built with a native Android shell + a zero-dependency web UI: animated jar, goal tracking with daily-target math, 52-week / 30-day / 100-day challenges, streaks, stats, shareable achievement cards, PIN lock, JSON backup, 3 languages and 12 currencies. ~450 KB APK, minSdk 23, no INTERNET permission at all.
 </details>
