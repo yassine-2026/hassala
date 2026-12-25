@@ -1,0 +1,37 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'com.hassala.app'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.hassala.app"
+        minSdk 23
+        targetSdk 34
+        versionCode 1
+        versionName "1.0.0"
+    }
+
+    signingConfigs {
+        release {
+            storeFile file("keystore/hassala-release.jks")
+            storePassword System.getenv("KS_PASS") ?: "hassala2026"
+            keyAlias System.getenv("KS_ALIAS") ?: "hassala"
+            keyPassword System.getenv("KS_PASS") ?: "hassala2026"
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            signingConfig signingConfigs.release
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    lint { abortOnError false }
+}
+
+dependencies { }

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="aurora">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#070B14">
+<title>حصّالة — Hassala</title>
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+
+<!-- ================= SVG sprite ================= -->
+<svg style="display:none" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-home" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M3 10.4 12 3l9 7.4V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>
+  </symbol>
+  <symbol id="i-target" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round">
+    <circle cx="12" cy="12" r="8.2"/><circle cx="12" cy="12" r="4.2"/><circle cx="12" cy="12" r="1" fill="currentColor"/>
+  </symbol>
+  <symbol id="i-trophy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 4H5.5a2.5 2.5 0 0 0 0 5H8M16 4h2.5a2.5 2.5 0 0 1 0 5H16"/>
+    <path d="M12 13v4M8.5 21h7l-.6-4h-5.8z"/>
+  </symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round">
+    <path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>
+  </symbol>
+  <symbol id="i-cog" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="12" cy="12" r="3.2"/>
+    <path d="M19.4 15a1.7 1.7 0 0 0 .34 1.87l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.7 1.7 0 0 0-1.87-.34 1.7 1.7 0 0 0-1 1.55V21a2 2 0 1 1-4 0v-.09A1.7 1.7 0 0 0 8.9 19.3a1.7 1.7 0 0 0-1.87.34l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.7 1.7 0 0 0 4.9 15a1.7 1.7 0 0 0-1.55-1H3a2 2 0 1 1 0-4h.09A1.7 1.7 0 0 0 4.7 8.9a1.7 1.7 0 0 0-.34-1.87l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.7 1.7 0 0 0 9 4.7a1.7 1.7 0 0 0 1-1.55V3a2 2 0 1 1 4 0v.09a1.7 1.7 0 0 0 1 1.55 1.7 1.7 0 0 0 1.87-.34l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.7 1.7 0 0 0 19.3 9v.09a1.7 1.7 0 0 0 1.55 1H21a2 2 0 1 1 0 4h-.09a1.7 1.7 0 0 0-1.51 1z"/>
+  </symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+    <path d="M12 5v14M5 12h14"/>
+  </symbol>
+  <symbol id="i-jar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="6" y="7" width="12" height="14" rx="4"/><path d="M8.5 3.5h7v3h-7z"/><path d="M9.6 15.5c1.4-1.2 3.4-1.2 4.8 0"/>
+  </symbol>
+  <symbol id="i-flame" viewBox="0 0 24 24" fill="currentColor">
+    <path d="M12 2s5 5.2 5 10a5 5 0 0 1-10 0c0-1.6.7-3.1 1.6-4.3.3 1 .9 1.8 1.7 2.2C10.6 7.6 12 2 12 2z"/>
+  </symbol>
+</svg>
+
+<div class="aurora"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div></div>
+<div class="grain"></div>
+
+<div id="app">
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-logo">
+        <svg viewBox="0 0 24 24" fill="none" stroke="url(#brandGrad)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <defs><linearGradient id="brandGrad" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#37e6a8"/><stop offset="1" stop-color="#f5c86b"/>
+          </linearGradient></defs>
+          <rect x="6" y="7" width="12" height="14" rx="4"/><path d="M8.5 3.5h7v3h-7z"/>
+          <path d="M9.4 16.4c1.5-1.3 3.7-1.3 5.2 0"/>
+        </svg>
+      </div>
+      <div>
+        <div class="brand-name" id="brandName">حصّالة</div>
+        <div class="brand-sub" id="brandSub">ادّخر بذكاء</div>
+      </div>
+    </div>
+    <div style="display:flex;align-items:center;gap:8px">
+      <div class="streak-pill" id="streakPill">
+        <svg class="flame" width="14" height="14" style="color:#ff9a76"><use href="#i-flame"/></svg>
+        <span id="streakTxt">0</span>
+      </div>
+      <button class="icon-btn" data-action="go" data-screen="set" aria-label="settings">
+        <svg width="19" height="19"><use href="#i-cog"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <div class="screens">
+    <section class="screen active" id="s-home"></section>
+    <section class="screen" id="s-goals"></section>
+    <section class="screen" id="s-ch"></section>
+    <section class="screen" id="s-stats"></section>
+    <section class="screen" id="s-set"></section>
+  </div>
+
+  <nav class="navbar">
+    <button class="nav-item active" data-action="go" data-screen="home">
+      <svg><use href="#i-home"/></svg><span data-t="nav_home">الرئيسية</span>
+    </button>
+    <button class="nav-item" data-action="go" data-screen="goals">
+      <svg><use href="#i-target"/></svg><span data-t="nav_goals">أهدافي</span>
+    </button>
+    <button class="fab" data-action="openDeposit" aria-label="add">
+      <svg><use href="#i-plus"/></svg>
+    </button>
+    <button class="nav-item" data-action="go" data-screen="ch">
+      <svg><use href="#i-trophy"/></svg><span data-t="nav_ch">التحديات</span>
+    </button>
+    <button class="nav-item" data-action="go" data-screen="stats">
+      <svg><use href="#i-chart"/></svg><span data-t="nav_stats">الإحصاء</span>
+    </button>
+  </nav>
+</div>
+
+<canvas id="confetti"></canvas>
+<div class="toast" id="toast"></div>
+<div class="sheet-back" id="sheetBack" data-action="closeSheet"></div>
+<div class="sheet" id="sheet"></div>
+
+<!-- ================= onboarding ================= -->
+<div class="welcome hidden" id="welcome">
+  <div class="wow" id="welcomeArt"></div>
+  <div class="dots-step" id="welcomeDots"><i class="on"></i><i></i><i></i></div>
+  <h1 id="wTitle"></h1>
+  <p id="wBody"></p>
+  <button class="btn" id="wNext"></button>
+  <button class="btn ghost sm mt8" id="wSkip" style="background:none;border:0;box-shadow:none;color:var(--txt-3)"></button>
+</div>
+
+<!-- ================= pin lock ================= -->
+<div class="lock-screen hidden" id="lockScreen">
+  <div style="text-align:center">
+    <div style="font-weight:800;font-size:18px" id="lockTitle">أدخل الرمز</div>
+    <div class="pin-dots" id="pinDots"><i></i><i></i><i></i><i></i></div>
+    <div class="keypad" id="keypad"></div>
+  </div>
+</div>
+
+<script src="js/i18n.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
